@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 # ---------- Réglages ----------
 URL = "https://progenda.be/calendars/docteur-heffinck-nathalie-ophtalmologue-braine-le-comte?locale=fr"
 NTFY = os.environ.get("NTFY_URL", "https://ntfy.sh/:)")
-LIMITE = date(2027, 9, 29)          # alerte si un créneau est AVANT cette date
+LIMITE = date(2027, 9, 1)          # alerte si un créneau est AVANT cette date
 ETAT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "etat.json")
 DEBUG = os.environ.get("DEBUG", "0") == "1"
 SIGNE_DE_VIE_JOURS = 7             # message "le bot tourne" tous les X jours (0 = jamais)
